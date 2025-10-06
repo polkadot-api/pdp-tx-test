@@ -1,0 +1,22 @@
+{
+  "name": "pdp-tx-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "postinstall": "papi"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.6.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@polkadot-api/descriptors": "file:.papi/descriptors",
+    "@polkadot-labs/hdkd-helpers": "^0.0.26",
+    "polkadot-api": "^1.19.2",
+    "rxjs": "^7.8.2"
+  }
+}
